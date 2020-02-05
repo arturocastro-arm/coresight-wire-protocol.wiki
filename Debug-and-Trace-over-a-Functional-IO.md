@@ -1,17 +1,21 @@
-Debug and Trace over a Functional I/O
-=====================
+
 
 Coresight SoC-600 provides features that allow platforms to implement Debug and Trace functionality over a "Functional I/O" interface (as opposed to JTAG/SWD, HSSTP or other traditional debug and trace interfaces)
 ​
+
 This allows high-speed functional interfaces (e.g. Ethernet, USB, PCIe, etc) that are already in the SoC to provide debug and trace. The debug and trace data can then be consumed by a host, e.g. a common PC (without the use of a traditional debug/trace probe), or by other specialized debug/trace hardware.
 ​
+
 A SoC-600 primer for Functional I/O
 ---------------------
-​
+
+
 The Coresight SoC-600 standard describes a new ETR mode that can be used for streaming trace. An ETR can use RAM on the platform as a trace buffer. It can issue a hardware interrupt on a certain buffer fill level, which is processed by a core to transmit trace over the Functional I/O.
 ​
+
 Coresight SoC-600 also describes, as part of ADIv6, a new DAP architecture. An memory mapped AP (which can provide debug data) can be accesed by a core.
 ​
+
 ​
 Enabling Debug and Trace over a Functional I/O
 ---------------------
@@ -27,6 +31,7 @@ The platform to be debugged (i.e. the "target") will provide functionality to pr
 Optionally, the platform can provide a System Description File (SDF), which contains information about its Coresight topology and the addresses of Coresight components.
 ​
 ​
+
 Debug agent configurations
 ---------------------
 ​
@@ -50,12 +55,14 @@ When running on a separate processor, the agent:
 * Uses a separate link to host (no bandwidth contention, needs extra hardware)
 ​
 ​
+
 Coresight Wire Protocol
 ---------------------
 ​
 Coresight Wire Protocol (CSWP) is a defined command-response protocol between the host and the target debug agent. It is transport neutral and a reference C library for decoding and encoding commands and responses is provided in this package. The CSWP spec is available in this package, under cswp/doc.
 ​
 ​
+
 Implementing debug support
 ---------------------
 ​
