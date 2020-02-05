@@ -13,7 +13,7 @@ A SoC-600 primer for Functional I/O
 The Coresight SoC-600 standard describes a new ETR mode that can be used for streaming trace. An ETR can use RAM on the platform as a trace buffer. It can issue a hardware interrupt on a certain buffer fill level, which is processed by a core to transmit trace over the Functional I/O.
 ​
 
-Coresight SoC-600 also describes, as part of ADIv6, a new DAP architecture. An memory mapped AP (which can provide debug data) can be accesed by a core.
+Coresight SoC-600 also describes, as part of ADIv6, a new DAP architecture. A memory mapped AP (which can provide debug data) can be accessed by a core.
 ​
 
 ​
@@ -44,7 +44,7 @@ When running in the same processor, the agent:
 * Accesses Coresight components via a driver, or as memory mapped registers
 * Does not need extra hardware
 * Cannot provide halting debug
-* Has an effect on the system under test (small execution overhead and shared bandwith on functional I/O)
+* Has an effect on the system under test (small execution overhead and shared bandwidth on functional I/O)
 * Needs an OS with driver support
 * Can collect samples of trace of specific OS processes
 ​
