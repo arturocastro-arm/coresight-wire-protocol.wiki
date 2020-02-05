@@ -26,10 +26,12 @@ The platform to be debugged (i.e. the "target") will provide functionality to pr
 * Collect trace data from an ETR and send it to a host
 * Service debug requests from host (halting debug and configure Coresight trace)
 * Provide driver support for ETR and functional I/O
-* Run an "agent" software, and be able to do so without a host requesto
+* Run an "agent" software, and be able to do so without a host request
 ​
+
 Optionally, the platform can provide a System Description File (SDF), which contains information about its Coresight topology and the addresses of Coresight components.
 ​
+[[https://github.com/arturocastro-arm/coresight-wire-protocol/blob/master/res/cswp.png|alt=CSWP]]
 ​
 
 Debug agent configurations
@@ -92,11 +94,22 @@ On the target side:
 * ETR driver that configures ETR and processes interrupts
 * Functional I/O server transport layer
 ​
+
+
+
 ArmDS Integration
 ---------------------
-​
+
+
 ArmDS add, manage, debug and decode trace from platforms over a functional I/O, via its 3rd Party Probe (3PP) support.
 ​
+
 Once a new 3PP has been added to a Configuration Database, the probes.xml file can be edited to specify the location of RDDI library implementations and additional configuration files.
 ​
-Look at the README in this repository for more information.
+
+This repo's README and the following links can provide further guidance:
+
+
+[Debug and Trace over Functional IO](https://developer.arm.com/docs/101470/1900/debugging-embedded-systems/debug-and-trace-over-functional-io)
+
+[Add a debug connection over Functional IO](https://developer.arm.com/docs/101470/1900/platform-configuration/debug-hardware-configuration/add-a-debug-connection-over-functional-io)
